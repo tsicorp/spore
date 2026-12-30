@@ -1,6 +1,6 @@
-# Spore — Android App Cloner for Multiple Accounts by TSI Corp
+# Spore App Cloner — Android App Cloner for Multiple Accounts by TSI Corp
 
-**Spore by TSI Corp** is an Android **app cloner** for **multiple accounts**: clone apps into dual / parallel instances, each with its own separate account and data. One app. Multiple instances.
+**Spore App Clone by TSI Corp** is an Android **app cloner** for **multiple accounts**: clone apps into dual / parallel instances, each with its own separate account and data. One app. Multiple instances.
 
 Spore also includes the **ORVEX browser**: ORVEX Web Clones keep up to 24 isolated website sessions, so you can stay signed in to multiple accounts on the same website at once.
 
