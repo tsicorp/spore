@@ -1,8 +1,11 @@
-title: "Spore — Android App Cloner for Multiple Accounts | TSI Corp"
-description: "Spore by TSI Corp is an Android app cloner for multiple accounts and dual apps, with the ORVEX browser for isolated web clone sessions. Download Spore V22 for Android 8+."
+title: "Spore App Cloner — Android App Cloner for Multiple Accounts | TSI Corp"
+description: "Spore App Cloner V22 by TSI Corp is a best-in-class Android app cloner for multiple accounts and dual apps, with the ORVEX browser for isolated web clone sessions. Download Spore V22 for Android 8+."
 author: "TSI Corp"
 url: "https://tsicorp.github.io"
 baseurl: "/spore"
 theme: jekyll-theme-primer
 lang: en-US
-keywords: "app cloner, multiple accounts, clone apps, dual apps, parallel apps, ORVEX browser, web clones, Android, Spore, TSI Corp"
+keywords: "spore app cloner, spore app clone, app cloner, multiple accounts, clone apps, dual apps, parallel apps, ORVEX browser, web clones, Android, Spore, TSI Corp"
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
