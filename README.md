@@ -4,26 +4,25 @@ One app. Multiple instances.
 
 Clone apps with separate accounts and data. ORVEX Web Clones keep up to 24 isolated website sessions.
 
-## Download Spore V21 (latest)
+## Download Spore V22 (latest)
 
-Official download (latest, Spore V21): [SporeV21.apk on GitHub Releases](https://github.com/tsicorp/spore/releases/tag/v21)
+Official download (latest, Spore V22): [SporeV22.apk on GitHub Releases](https://github.com/tsicorp/spore/releases/tag/v22)
 
-Verify SHA-256 before install: `6333e8ae84b7387be78ce4cd43de3a5e022d818b5fd7ed91c46d689e49ce4914`
+Verify SHA-256 before install: `e4ce041f98a53ec29aa47bdbafd7e288c80289d27a3f3f0384dbc41195b11d13`
 
-## What's new in V21
+## Requirements
 
-- Scroll improvements
-- PIN support
-- Incognito mode
-- Updated dialogs
-- Game
-- Clone APK
-- Studio
+- Android 8 or later
+- Target SDK 37
+
+## What's new in V22
+
+- Latest fixes and improvements
+- Updated for target SDK 37
+- Android 8 or later support
 
 ## Install
 
-1. Download **SporeV21.apk** from the [Spore V21 release](https://github.com/tsicorp/spore/releases/tag/v21).
+1. Download **SporeV22.apk** from the [Spore V22 release](https://github.com/tsicorp/spore/releases/tag/v22).
 2. Open the downloaded APK on your Android device and allow installation if prompted.
-3. Install Spore V21 and open the app.
-
-Support: tsicorp.support@gmail.com
+3. Install Spore V22 and open the app.
