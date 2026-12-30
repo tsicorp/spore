@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tsicorp.github.io/spore/sitemap.xml
+
+
