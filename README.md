@@ -20,7 +20,7 @@ Spore also includes the **ORVEX browser**: ORVEX Web Clones keep up to 24 isolat
 
 Official download (latest, Spore V22): [SporeV22.apk on GitHub Releases](https://github.com/tsicorp/spore/releases/tag/v22)
 
-Verify SHA-256 before install: `e4ce041f98a53ec29aa47bdbafd7e288c80289d27a3f3f0384dbc41195b11d13`
+Verify SHA-256 before install: `c45190a10da7724156e1d43b703e20a25519c3a451485556270117ed59cb81ab`
 
 ## App Cloner Features — Clone Apps, Dual Apps & Multiple Accounts
 
